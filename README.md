@@ -46,6 +46,8 @@ This project is intended **only for cybersecurity education, security awareness 
 
 Educational Use
 
-#usage commands
+## usage command
 
-bash (name of witch tool you what)
+apt update && apt upgrade
+bash phishkit-V2.sh
+
